@@ -1,5 +1,8 @@
 # Products Restricted Zones for Zen Cart
 
+**Download the install ZIP:** [ProductsRestrictedZones-v2.0.10-zen-repository.zip](https://raw.githubusercontent.com/mprough/Products-Restricted-Zones-for-Zen-Cart/main/dist/ProductsRestrictedZones-v2.0.10-zen-repository.zip). Extract it on your computer and follow the installation instructions below.
+
+
 Products Restricted Zones prevents selected products or entire categories from shipping to specified Zen Cart zone definitions. It can also limit a product to approved zones and optionally replace a restricted item with an active product whose model uses a configured suffix.
 
 Version 2.0.10 is a complete modernization of the legacy v1.1.1 release. It is encapsulated for Zen Cart Plugin Manager, makes no core-file edits, corrects the original multi-rule evaluation, recognizes both state-specific and country-wide zone-definition entries, and blocks restricted orders in standard Zen Cart checkout and One Page Checkout.
